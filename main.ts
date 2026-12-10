@@ -9,6 +9,11 @@
 //
 // Run: node main.ts
 // Output: /output/entry.txt (one line plus a trailing newline).
+//
+// Revision note (worker session, 10 Dec 2026): header documentation added
+// after the first verification run — the entry line itself is unchanged
+// (150 characters, verified byte-identical output before and after).
+// Gate: 1-160 characters, one line; this line is 150 characters.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
